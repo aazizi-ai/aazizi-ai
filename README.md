@@ -1,5 +1,6 @@
-## Hi there 👋
+Welcome to Azizi's GitHub! 👋
 
+I am a tech-lover who loves to explore different ways of programming (making something out of nothing!) - whether that be through new tools. languages, or applications.
 <!--
 **aazizi-ai/aazizi-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
